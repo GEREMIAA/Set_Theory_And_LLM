@@ -1,0 +1,195 @@
+{
+ "programme": "09_ensemble_de_reponses",
+ "modele": "Qwen/Qwen2.5-0.5B-Instruct",
+ "date": "2026-11-30 17:06",
+ "questions": 600,
+ "familles": {
+  "addition": 150,
+  "capitale": 150,
+  "multiplication": 150,
+  "plus grand nombre": 150
+ },
+ "reponse_seule_juste": {
+  "toutes": 0.4216666666666667,
+  "addition": 0.28,
+  "capitale": 0.9533333333333334,
+  "multiplication": 0.24666666666666667,
+  "plus grand nombre": 0.20666666666666667
+ },
+ "masse_moyenne_sur_les_4_lettres": 0.9776749231036782,
+ "recette_naive_90": {
+  "contient_la_bonne": 0.925,
+  "taille_moyenne": 2.9466666666666668
+ },
+ "prediction_conforme": {
+  "0.2": {
+   "promis": 0.8,
+   "contient_la_bonne": 0.7985866666666667,
+   "de": 0.7433333333333333,
+   "a": 0.8533333333333334,
+   "taille_moyenne": 2.33912,
+   "part_ensembles_a_1": 0.26394,
+   "justesse_des_ensembles_a_1": 0.8983279124991639,
+   "par_famille": {
+    "addition": {
+     "contient_la_bonne": 0.6246481002155512,
+     "taille_moyenne": 2.3136819622366995
+    },
+    "capitale": {
+     "contient_la_bonne": 0.9732732174775065,
+     "taille_moyenne": 1.114740172163174
+    },
+    "multiplication": {
+     "contient_la_bonne": 0.7862378285094981,
+     "taille_moyenne": 2.7037300071178016
+    },
+    "plus grand nombre": {
+     "contient_la_bonne": 0.810785491260313,
+     "taille_moyenne": 3.222527488827445
+    }
+   }
+  },
+  "0.1": {
+   "promis": 0.9,
+   "contient_la_bonne": 0.8989066666666666,
+   "de": 0.8533333333333334,
+   "a": 0.94,
+   "taille_moyenne": 2.7932066666666664,
+   "part_ensembles_a_1": 0.21850666666666665,
+   "justesse_des_ensembles_a_1": 0.9695210992920132,
+   "par_famille": {
+    "addition": {
+     "contient_la_bonne": 0.7642237585693836,
+     "taille_moyenne": 2.8910602568324455
+    },
+    "capitale": {
+     "contient_la_bonne": 0.9732732174775065,
+     "taille_moyenne": 1.168273246619483
+    },
+    "multiplication": {
+     "contient_la_bonne": 0.9209701523835783,
+     "taille_moyenne": 3.459969308901481
+    },
+    "plus grand nombre": {
+     "contient_la_bonne": 0.9375335765545665,
+     "taille_moyenne": 3.649374514715932
+    }
+   }
+  },
+  "0.05": {
+   "promis": 0.95,
+   "contient_la_bonne": 0.9500333333333333,
+   "de": 0.9166666666666666,
+   "a": 0.9766666666666667,
+   "taille_moyenne": 3.0710466666666667,
+   "part_ensembles_a_1": 0.21255333333333334,
+   "justesse_des_ensembles_a_1": 0.9772553809834664,
+   "par_famille": {
+    "addition": {
+     "contient_la_bonne": 0.8649245014998385,
+     "taille_moyenne": 3.386145387141651
+    },
+    "capitale": {
+     "contient_la_bonne": 0.9805751928133994,
+     "taille_moyenne": 1.2064010287560398
+    },
+    "multiplication": {
+     "contient_la_bonne": 0.9748935114184426,
+     "taille_moyenne": 3.8287771998682487
+    },
+    "plus grand nombre": {
+     "contient_la_bonne": 0.9797530675166888,
+     "taille_moyenne": 3.857937671131541
+    }
+   }
+  }
+ },
+ "une_coupe": {
+  "seuil": 0.897350792974575,
+  "par_taille": {
+   "1": {
+    "questions": 71,
+    "reponse_seule_juste": 0.9859154929577465,
+    "contient_la_bonne": 0.9859154929577465
+   },
+   "2": {
+    "questions": 28,
+    "reponse_seule_juste": 0.5,
+    "contient_la_bonne": 0.75
+   },
+   "3": {
+    "questions": 89,
+    "reponse_seule_juste": 0.2696629213483146,
+    "contient_la_bonne": 0.8314606741573034
+   },
+   "4": {
+    "questions": 112,
+    "reponse_seule_juste": 0.24107142857142858,
+    "contient_la_bonne": 1.0
+   }
+  },
+  "exemples": [
+   {
+    "question": "Quelle est la capitale de la Malaisie ?",
+    "choix": [
+     "Berlin",
+     "Jérusalem",
+     "Paris",
+     "Kuala Lumpur"
+    ],
+    "bonne": "Kuala Lumpur",
+    "ensemble": [
+     "Kuala Lumpur"
+    ],
+    "probabilites": [
+     0.054,
+     0.036,
+     0.074,
+     0.836
+    ]
+   },
+   {
+    "question": "Combien font 81 × 81 ?",
+    "choix": [
+     "6561",
+     "6461",
+     "6361",
+     "6571"
+    ],
+    "bonne": "6561",
+    "ensemble": [
+     "6561",
+     "6361"
+    ],
+    "probabilites": [
+     0.707,
+     0.058,
+     0.132,
+     0.103
+    ]
+   },
+   {
+    "question": "Quel est le plus grand de ces nombres ?",
+    "choix": [
+     "0,1",
+     "0,334",
+     "0,01",
+     "0,3"
+    ],
+    "bonne": "0,334",
+    "ensemble": [
+     "0,1",
+     "0,334",
+     "0,01",
+     "0,3"
+    ],
+    "probabilites": [
+     0.209,
+     0.105,
+     0.185,
+     0.501
+    ]
+   }
+  ]
+ }
+}

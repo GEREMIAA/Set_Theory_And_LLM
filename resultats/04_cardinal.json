@@ -1,0 +1,13 @@
+{
+ "programme": "04_cardinal",
+ "modele": "Qwen/Qwen2.5-0.5B-Instruct",
+ "date": "2026-11-30 05:40",
+ "V": 151665,
+ "phrase": "le chat noir dort sur le lit car il fait froid dans la maison ce soir",
+ "numero": "21477397464090512681335850060952288731825225511590338372083261777031227961631706493948",
+ "chiffres": 86,
+ "aller_retour": true,
+ "bijection_testee": true,
+ "dimension": 896,
+ "bits_par_point": 28672
+}

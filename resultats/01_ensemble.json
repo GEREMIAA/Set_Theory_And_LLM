@@ -1,0 +1,41 @@
+{
+ "programme": "01_ensemble",
+ "modele": "Qwen/Qwen2.5-0.5B-Instruct",
+ "date": "2026-11-30 05:40",
+ "V": 151665,
+ "sans_doublon": true,
+ "familles": {
+  "lettres latines seulement": 72830,
+  "contient un caractère chinois": 25557,
+  "chiffres seulement": 28,
+  "autres": 53250
+ },
+ "phrase": "le chat noir dort sur le lit car il fait froid dans la maison ce soir",
+ "mots": 16,
+ "jetons": [
+  "le",
+  " chat",
+  " noir",
+  " dort",
+  " sur",
+  " le",
+  " lit",
+  " car",
+  " il",
+  " fait",
+  " f",
+  "roid",
+  " dans",
+  " la",
+  " maison",
+  " ce",
+  " soir"
+ ],
+ "mot_long": [
+  "ant",
+  "icon",
+  "stitution",
+  "nel",
+  "lement"
+ ]
+}

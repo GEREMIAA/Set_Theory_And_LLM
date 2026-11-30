@@ -4,7 +4,10 @@
 
 Un grand modèle de langage (LLM) comme Qwen, Llama ou Claude a l'air d'une machine mystérieuse. Pourtant, beaucoup de ses pièces sont des objets que les mathématiciens connaissent depuis plus d'un siècle : des **ensembles**, des **fonctions**, des **relations** et des **infinis**. Ce dépôt les montre, une idée à la fois, sans formules compliquées.
 
-Pour l'instant, il contient l'affiche. D'autres explications et programmes viendront.
+Le dépôt contient :
+- **l'affiche** ci-dessus ;
+- **huit petits programmes**, un par idée de l'affiche, qui mesurent chaque idée sur un vrai modèle : voir la notice [Huit idées, vues dans un vrai modèle](notice_huit_idees.md) ;
+- **un cas concret utile** : un modèle qui sait dire « je ne sais pas », en rendant un *ensemble* de réponses au lieu d'une seule : voir la notice [L'ensemble de réponses](notice_ensemble_de_reponses.md).
 
 ## Les huit idées de l'affiche
 
@@ -26,7 +29,35 @@ Elle se lit du centre vers le bord :
 - **l'anneau** : les 32 parties de l'ensemble E = {le, chat, dort, sur, lit}, puisque \|P(E)\| = 2⁵ = 32. Sur chaque rayon, un point plein veut dire que le mot est dans la partie, un rond vide qu'il n'y est pas. Le petit nombre donne le cardinal de la partie. D'un rayon au suivant, un seul mot change (ordre de Gray).
 - **les huit maisons** : les huit idées du tableau ci-dessus, chacune avec un petit schéma.
 
-**Honnêteté :** le seul chiffre mesuré est la taille du vocabulaire de Qwen 2.5, lue dans son fichier `tokenizer.json`. Les petits graphiques sont des **schémas** pour illustrer les idées, pas des mesures.
+**Honnêteté :** sur l'affiche, le seul chiffre mesuré est la taille du vocabulaire de Qwen 2.5. Les petits graphiques sont des **schémas** pour illustrer les idées, pas des mesures. Les vraies mesures sont dans les notices ; elles nuancent l'affiche sur deux points : la phrase de 16 mots fait 17 jetons, et les mots voisins ne forment de vraies classes qu'après avoir forcé la transitivité.
+
+## Les mesures, en bref
+
+Tout tourne sur le processeur d'un PC ordinaire, avec le petit modèle libre Qwen2.5-0.5B (1 Go).
+
+| | Idée | Ce qu'on a mesuré |
+|---|---|---|
+| 1 | L'ensemble | 151 665 jetons, aucun doublon |
+| 2 | Les suites | dès 16 jetons, plus de textes possibles que d'atomes dans l'univers |
+| 3 | La fonction | même texte → mêmes probabilités, dont la somme vaut 1 |
+| 4 | Le cardinal | chaque texte reçoit un numéro, et on retrouve le texte à partir du numéro |
+| 5 | La diagonale | dès 2 jetons de contexte, plus de fonctions possibles que de modèles de cette taille |
+| 6 | L'équivalence | « se ressembler » n'est transitif que dans 69 % des cas : ce n'est pas une vraie équivalence |
+| 7 | L'ordre | le regard vers le futur vaut exactement 0 ; changer la fin ne change rien au début |
+| 8 | Russell | **pas de conclusion** : le petit modèle répond « faux » à presque tout |
+| 9 | L'ensemble de réponses | promis « la bonne réponse est dedans 9 fois sur 10 » : obtenu 89,9 % |
+
+Chaque notice dit aussi ce que la mesure **ne prouve pas**.
+
+## Refaire les mesures
+
+```bash
+pip install torch transformers
+cd programmes
+python 01_ensemble.py        # puis 02 … 09 ; les résultats vont dans resultats/
+```
+
+Le modèle (1 Go) se télécharge tout seul au premier lancement. Aucune carte graphique n'est nécessaire.
 
 ## Refaire l'affiche
 

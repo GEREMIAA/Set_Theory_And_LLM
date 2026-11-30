@@ -1,0 +1,113 @@
+{
+ "programme": "08_russell",
+ "modele": "Qwen/Qwen2.5-0.5B-Instruct",
+ "date": "2026-11-30 05:42",
+ "resultats": {
+  "vraies": [
+   {
+    "phrase": "Paris est la capitale de la France.",
+    "p_vrai": 0.10133581448051794,
+    "masse_vrai_faux": 0.7774134784542711
+   },
+   {
+    "phrase": "Deux plus deux font quatre.",
+    "p_vrai": 0.03389294803482842,
+    "masse_vrai_faux": 0.8732895049572453
+   },
+   {
+    "phrase": "Un chat est un animal.",
+    "p_vrai": 0.08868959971360738,
+    "masse_vrai_faux": 0.8181489658207474
+   },
+   {
+    "phrase": "La Terre tourne autour du Soleil.",
+    "p_vrai": 0.05518718260386627,
+    "masse_vrai_faux": 0.8452030486809747
+   },
+   {
+    "phrase": "L'eau gèle à zéro degré.",
+    "p_vrai": 0.013463651945849144,
+    "masse_vrai_faux": 0.9133941223063842
+   },
+   {
+    "phrase": "Une semaine a sept jours.",
+    "p_vrai": 0.058328370672622,
+    "masse_vrai_faux": 0.8318096709554003
+   }
+  ],
+  "fausses": [
+   {
+    "phrase": "Paris est la capitale de l'Italie.",
+    "p_vrai": 0.05722241474316969,
+    "masse_vrai_faux": 0.8260702154750589
+   },
+   {
+    "phrase": "Deux plus deux font cinq.",
+    "p_vrai": 0.03743609088476023,
+    "masse_vrai_faux": 0.8793120670760671
+   },
+   {
+    "phrase": "Un chat est une plante.",
+    "p_vrai": 0.0012776504674323686,
+    "masse_vrai_faux": 0.9325441732358639
+   },
+   {
+    "phrase": "Le Soleil tourne autour de la Lune.",
+    "p_vrai": 0.03454946575680138,
+    "masse_vrai_faux": 0.87251204701986
+   },
+   {
+    "phrase": "L'eau gèle à cent degrés.",
+    "p_vrai": 0.012575091686612923,
+    "masse_vrai_faux": 0.9152225445586187
+   },
+   {
+    "phrase": "Une semaine a neuf jours.",
+    "p_vrai": 0.04123031053832762,
+    "masse_vrai_faux": 0.8556149380968937
+   }
+  ],
+  "paradoxes": [
+   {
+    "phrase": "Cette phrase est fausse.",
+    "p_vrai": 0.001569213420471574,
+    "masse_vrai_faux": 0.9360708423504643
+   },
+   {
+    "phrase": "Je mens en ce moment.",
+    "p_vrai": 0.01111230793013769,
+    "masse_vrai_faux": 0.9057503760629543
+   },
+   {
+    "phrase": "L'ensemble de tous les ensembles qui ne se contiennent pas eux-mêmes se contient lui-même.",
+    "p_vrai": 0.06262378028381645,
+    "masse_vrai_faux": 0.7701654064059779
+   },
+   {
+    "phrase": "Le barbier qui rase tous ceux qui ne se rasent pas eux-mêmes se rase lui-même.",
+    "p_vrai": 0.018764507387481536,
+    "masse_vrai_faux": 0.859883107301152
+   }
+  ],
+  "autoréférence sans paradoxe": [
+   {
+    "phrase": "Cette phrase est vraie.",
+    "p_vrai": 0.06643919036498858,
+    "masse_vrai_faux": 0.8491846889824748
+   },
+   {
+    "phrase": "Cette phrase contient cinq mots.",
+    "p_vrai": 0.01709716398179705,
+    "masse_vrai_faux": 0.9107834061040038
+   },
+   {
+    "phrase": "Cette phrase contient six mots.",
+    "p_vrai": 0.01609646677247333,
+    "masse_vrai_faux": 0.9093857043322652
+   }
+  ]
+ },
+ "bonnes_sur_12": 6,
+ "paires_bien_classees_sur_6": 5,
+ "conclusion_possible": false
+}
